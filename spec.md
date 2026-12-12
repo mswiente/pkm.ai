@@ -1,10 +1,11 @@
 # AI-basiertes Personal Knowledge System
 
-> **Stand 2026-10-11:** Die Abschnitte 1–17 beschreiben den bisherigen
-> CLI-/Obsidian-Ansatz einschließlich seiner damaligen Ausbauideen. Der neue,
-> noch nicht implementierte Zielstand steht in [Abschnitt 18: Geplant](#18-geplant-github-markdown-und-mcp).
-> Für die Neuentwicklung hat Abschnitt 18 bei Abweichungen Vorrang; die bestehende
-> CLI bleibt bis zur ausdrücklich durchgeführten Migration unverändert.
+> **Stand 2026-12-12:** Die Abschnitte 1–17 beschreiben den bisherigen
+> CLI-/Obsidian-Ansatz einschließlich seiner damaligen Ausbauideen. Der neue
+> Zielstand ist nicht mehr hier spezifiziert, sondern in
+> [`mswiente/pkm-mcp` SPEC-0001](https://github.com/mswiente/pkm-mcp/blob/main/docs/specs/0001-pkm-mcp.md).
+> Abschnitt 18 bleibt als Vorgeschichte erhalten und gilt nicht mehr. Die
+> bestehende CLI bleibt bis zur ausdrücklich durchgeführten Migration unverändert.
 
 ## 1. Zielbild
 
@@ -1449,7 +1450,12 @@ MVP ist abgeschlossen. Nächste Ausbaustufen:
 
 ## 18. Geplant: GitHub, Markdown und MCP
 
-**Status:** Entwurf / noch nicht implementiert. **Erstellt und aktualisiert:** 2026-10-11.
+> **Abgelöst am 2026-12-12** durch [`mswiente/pkm-mcp` SPEC-0001](https://github.com/mswiente/pkm-mcp/blob/main/docs/specs/0001-pkm-mcp.md).
+> Dieser Abschnitt bleibt unverändert als Vorgeschichte erhalten. Die Abweichungen
+> stehen dort in §14, unter anderem: kein gemeinsamer Kern mit der Go-CLI,
+> Dateinamen ohne UUID-Präfix und Reader-Übernahme über den Tag `pkm`.
+
+**Status:** abgelöst (zuvor Entwurf). **Erstellt und aktualisiert:** 2026-10-11.
 Grundlage ist die Unterhaltung „Daily AI Tech Brief“ vom 2026-10-11 zum
 Reader→PKM-Workflow und zur Vereinheitlichung mit Live Journal und Training Journal.
 Dieser Abschnitt spezifiziert das Zielverhalten; er behauptet keine vorhandenen MCP-Funktionen.
